@@ -1,0 +1,75 @@
+[
+  {
+    "id": "proj_hos_explainer",
+    "title": "HOS Project Explainer",
+    "shortDescription": "A local app where I upload my projects, generate LLM snapshots, and save goals, features, challenges, and outcomes for reuse in interviews and READMEs.",
+    "goals": [
+      "Organize my projects in one place",
+      "Create reusable explanations for interviews",
+      "Keep human edits ahead of automation"
+    ],
+    "features": [
+      "Project upload",
+      "LLM snapshot generation",
+      "Snapshot saving and export",
+      "Structured sections: goals, features, challenges, outcomes"
+    ],
+    "techStack": ["TypeScript", "React", "Local storage", "LLM API"],
+    "challenges": [
+      "Structuring messy project data into consistent JSON",
+      "Designing prompts that stay helpful without inventing facts"
+    ],
+    "outcomes": [
+      "Reusable project descriptions",
+      "Faster interview preparation",
+      "Clearer storytelling about my work"
+    ],
+    "lessons": [
+      "How to design AI-assisted workflows with guardrails",
+      "Why schemas matter when models are involved"
+    ],
+    "tags": ["AI", "local app", "portfolio", "productivity", "interviews"]
+  },
+  {
+    "id": "proj_volt_dashboard",
+    "title": "Volt Dashboard",
+    "shortDescription": "SMB analytics dashboard for energy usage spikes, weekly alerts, and operator-friendly review flows.",
+    "goals": [
+      "Make anomalies obvious without overwhelming operators",
+      "Ship a credible MVP quickly for a demo cohort"
+    ],
+    "features": ["Alert timeline", "Weekly digest (mock)", "CSV export", "Role-based views"],
+    "techStack": ["React", "REST API", "Charting library", "Vitest"],
+    "challenges": [
+      "Charts readable on small laptops",
+      "Flaky partner webhooks during demos"
+    ],
+    "outcomes": [
+      "Faster weekly triage",
+      "Clearer stakeholder demos"
+    ],
+    "lessons": ["Operational UX is part of the feature, not last-mile polish"],
+    "tags": ["dashboard", "B2B", "data", "frontend"]
+  },
+  {
+    "id": "proj_taskflow_cli",
+    "title": "TaskFlow CLI",
+    "shortDescription": "A small command-line habit tracker with streaks, lightweight persistence, and plain-text reports for weekly reviews.",
+    "goals": [
+      "Reduce friction for daily check-ins",
+      "Stay offline-first and scriptable"
+    ],
+    "features": ["Add/list habits", "Streak calculation", "Weekly summary export"],
+    "techStack": ["Rust", "Serde", "JSON file storage"],
+    "challenges": [
+      "Designing intuitive flags without a GUI",
+      "Handling timezone-less date boundaries"
+    ],
+    "outcomes": [
+      "Consistent personal tracking for 60+ days",
+      "Reusable pattern for other CLIs"
+    ],
+    "lessons": ["CLI UX benefits from great defaults and predictable file layout"],
+    "tags": ["CLI", "Rust", "productivity", "offline"]
+  }
+]

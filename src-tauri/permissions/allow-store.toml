@@ -1,0 +1,11 @@
+[[permission]]
+identifier = "allow-store"
+description = "Persist app data to disk"
+
+[permission.commands]
+allow = [
+    "load_persisted_store",
+    "save_persisted_store",
+    "clear_persisted_store",
+]
+deny = []
