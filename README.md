@@ -38,6 +38,10 @@ CI=false npm run tauri build
 
 There is **no** cloud sync, **no** SQLite in this release, and **no** account system.
 
+## Author
+
+**zayzyyazy** — https://github.com/zayzyyazy
+
 ## Configure OpenAI
 
 1. Open **Settings**.
